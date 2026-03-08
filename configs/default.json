@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "unified-qa-agent": {
+      "command": "npx",
+      "args": ["playwright", "run-test-mcp-server"],
+      "env": {
+        "HITL_REQUIRED": "true",
+        "PLAYWRIGHT_HEADLESS": "false"
+      },
+      "autoApprove": [
+        "browser_snapshot",
+        "browser_navigate"
+      ]
+    }
+  }
+}
